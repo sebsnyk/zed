@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@octokit/rest": "^21.1.0",
-    "@slack/webhook": "^7.0.4",
+    "@slack/webhook": "^8.0.0",
     "date-fns": "^4.1.0",
     "octokit": "^4.1.1"
   },
